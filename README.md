@@ -17,6 +17,7 @@
 * [ifind](https://www.51ifind.com/index.php?c=index&a=iFinDPC) — 同花顺金融数据终端，定价约wind的1/3
 * [choice数据](https://choice.eastmoney.com/) — 东方财富数据终端，choice质量据说不如ifind
 *  [彭博bloomberg数据服务](https://www.bloombergchina.com/solution/data-content/) — 约2w刀/年，具体需要咨询销售
+* [AI K-Stock Data](https://aikstockdata.com) -- 韩国股票数据服务，免费远程 MCP 提供 KOSPI/KOSDAQ/KONEX 的 T+1 确认收盘价、DART 披露时间与季度业绩，无需 API 密钥（非实时行情）
 
 ## 回测引擎
 * [qlib](https://github.com/microsoft/qlib) -- 微软开源的量化平台，目标是在量化投资中创造ai技术的价值，可以方便进行量化策略调研，它包含了包括数据处理、模型训练和回测等整个机器学习pipeline，覆盖了量化投资的各个环节：寻找alpha，风险建模，组合优化和订单执行
